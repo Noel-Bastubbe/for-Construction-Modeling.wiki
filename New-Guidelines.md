@@ -6,5 +6,5 @@
 **Description:** 
 ## G4 (not implemented) - Attribute Types of Goal Model correspond to Attributes Types of Data Model
 **Description:** 
-## G5 (not implemented) - Attributes of Goal Model corresponds to Attributes of Data Model
+## G5 (not implemented) - Object States of Goal Model corresponds to OLC of Data Class
 **Description:** 
