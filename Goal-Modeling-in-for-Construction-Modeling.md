@@ -1,1 +1,1 @@
-The goal modeling is implemented via the [object diagram modeler](https://github.com/timKraeuter/object-diagram-modeler/tree/master/modeler) by Tim Kräuter. 
+The goal modeling is implemented via the [object diagram modeler](https://github.com/timKraeuter/object-diagram-modeler/tree/master/modeler) by Tim Kräuter. You are supposed to model the goal state of each relevant object. The goal modeler is NOT YET linked to the other diagram modelers via the mediator in order to realise cross-model guidelines.
