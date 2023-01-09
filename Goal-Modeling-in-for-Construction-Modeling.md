@@ -1,0 +1,1 @@
+The goal modeling is implemented via the [object diagram modeler](https://github.com/timKraeuter/object-diagram-modeler/tree/master/modeler) by Tim Kräuter. 
