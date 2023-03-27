@@ -3,7 +3,7 @@
 **Background**
 
 > [General Characteristics of fCM](https://github.com/bptlab/fCM-design-support/wiki/General-Characteristics-of-fCM)  
-[Example Use Case Criminal Justice](https://github.com/bptlab/fCM-design-support/wiki/Example-Use-Case---Criminal-Justice)
+[Goal Modeling in for-Construction-Modeling](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Goal-Modeling-in-for-Construction-Modeling)
 
 [**Architecture**](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Architecture)
 
