@@ -5,6 +5,8 @@
 > [General Characteristics of fCM](https://github.com/bptlab/fCM-design-support/wiki/General-Characteristics-of-fCM)  
 [Example Use Case Criminal Justice](https://github.com/bptlab/fCM-design-support/wiki/Example-Use-Case---Criminal-Justice)
 
+[**Architecture**](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Architecture)
+
 [**Guidelines**](https://github.com/bptlab/fCM-design-support/wiki/Guidelines)  
 
 > [General](https://github.com/bptlab/fCM-design-support/wiki/General)  
