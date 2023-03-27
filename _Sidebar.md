@@ -1,25 +1,18 @@
-## [Home](https://github.com/bptlab/fCM-design-support/wiki/Home)
+[**Home**](https://github.com/bptlab/fCM-design-support/wiki/Home)
 
-## Background
+**Background**
 
-### [General Characteristics of fCM](https://github.com/bptlab/fCM-design-support/wiki/General-Characteristics-of-fCM)
+> [General Characteristics of fCM](https://github.com/bptlab/fCM-design-support/wiki/General-Characteristics-of-fCM)  
+[Example Use Case Criminal Justice](https://github.com/bptlab/fCM-design-support/wiki/Example-Use-Case---Criminal-Justice)
 
-### [Example Use Case Criminal Justice](https://github.com/bptlab/fCM-design-support/wiki/Example-Use-Case---Criminal-Justice)
+[**Guidelines**](https://github.com/bptlab/fCM-design-support/wiki/Guidelines)  
 
-## [Guidelines](https://github.com/bptlab/fCM-design-support/wiki/Guidelines)
+> [General](https://github.com/bptlab/fCM-design-support/wiki/General)  
+[Fragments](https://github.com/bptlab/fCM-design-support/wiki/Fragments)  
+[Object Lifecycle (OLC)](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-%28OLC%29)  
+[Data Model](https://github.com/bptlab/fCM-design-support/wiki/Data-Model)  
+[Termination Condition](https://github.com/bptlab/fCM-design-support/wiki/Goal-State)  
+Dependency Model  
+[Consistency](https://github.com/bptlab/fCM-design-support/wiki/Consistency)  
 
-### [General](https://github.com/bptlab/fCM-design-support/wiki/General)
-
-### [Fragments](https://github.com/bptlab/fCM-design-support/wiki/Fragments)
-
-### [Object Lifecycle (OLC)](https://github.com/bptlab/fCM-design-support/wiki/Object-Lifecycle-%28OLC%29)
-
-### [Data Model](https://github.com/bptlab/fCM-design-support/wiki/Data-Model)
-
-### [Termination Condition](https://github.com/bptlab/fCM-design-support/wiki/Goal-State)
-
-### Dependency Model
-
-### [Consistency](https://github.com/bptlab/fCM-design-support/wiki/Consistency)
-
-## [Guideline Integration](https://github.com/bptlab/fCM-design-support/wiki/Guideline-Integration)
+[Guideline Integration**](https://github.com/bptlab/fCM-design-support/wiki/Guideline-Integration)**
