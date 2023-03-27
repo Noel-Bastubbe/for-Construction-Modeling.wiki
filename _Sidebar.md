@@ -15,4 +15,4 @@
 Dependency Model  
 [Consistency](https://github.com/bptlab/fCM-design-support/wiki/Consistency)  
 
-[Guideline Integration**](https://github.com/bptlab/fCM-design-support/wiki/Guideline-Integration)**
+[**Guideline Integration**](https://github.com/bptlab/fCM-design-support/wiki/Guideline-Integration)
