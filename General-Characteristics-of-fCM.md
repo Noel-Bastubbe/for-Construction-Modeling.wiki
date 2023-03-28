@@ -18,7 +18,7 @@ References: [[Hewelt and Weske, 2016]](https://github.com/bptlab/fCM-design-supp
 
 # Goal-orientation
 
-The execution of an fCM process means, above all, that the case object is continuously updated and resolved until a (pre-defined) process goal is reached, i.e., the situation of the case is resolved. Thus, it is not about working through a predefined list of activities, but rather about selecting specific activities/fragments to resolve the case object based on the evolution of the data during the process. Therefore, the designer should be able to capture the process goal with a set of data objects in certain states (cf. [goal state](https://github.com/bptlab/fCM-design-support/wiki/Goal-State#g1---use-a-disjunctive-normal-form-to-model-goal-states)).
+The execution of an fCM process means, above all, that the case object is continuously updated and resolved until a (pre-defined) process goal is reached, i.e., the situation of the case is resolved. Thus, it is not about working through a predefined list of activities, but rather about selecting specific activities/fragments to resolve the case object based on the evolution of the data during the process. Therefore, the designer should be able to capture the process goal with a set of data objects in certain states (cf. [termination condition](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Termination-Condition)).
 
 References: [[Haarmann, 2020]](https://github.com/bptlab/fCM-design-support/wiki/General-Characteristics-of-fCM#references), [[Haarmann, 2021]](https://github.com/bptlab/fCM-design-support/wiki/General-Characteristics-of-fCM#references)
 
