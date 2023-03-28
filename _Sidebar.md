@@ -14,7 +14,7 @@
 [Object Lifecycle (OLC)](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Object-Lifecycle-(OLC))  
 [Data Model](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Data-Model)  
 [Termination Condition](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Termination-Condition)  
-[Dependency Model](https://github.com/bptlab/fCM-design-support/wiki)  
+[Dependency Model](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Dependency-Model)  
 [Consistency](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Consistency)  
 
 [**Guideline Integration**](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Guideline-Integration)
