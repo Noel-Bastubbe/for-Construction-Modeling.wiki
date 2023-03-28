@@ -20,13 +20,11 @@ _Example_DEP2_
 
 # DEP3 - Mind Cyclic Dependencies.
 
-**Description**: When there is a cycle in the dependency model it is not clear which Objective is the first one to be fulfilled. The Designer should make sure to only create linear sequences of Objectives to obtain clarity of their processing order.
+**Description**: The Designer should make sure to only create linear sequences of Objectives to obtain clarity of their processing order.
 
-**References**:
+Example: When there is a cycle in the dependency model as shown in the figure below it is not clear which Objective is the first one to be fulfilled. They're not only missing a clear semantic but also an incoming transition form the Start State. In this case we would violate both Guidelines DEP1 and DEP2.
 
-# DEP3 - Mind Cyclic Dependencies.
-
-**Description**: When there is a cycle in the dependency model it is not clear which Objective is the first one to be fulfilled. The Designer should make sure to only create linear sequences of Objectives to obtain clarity of their processing order.
+_Example_DEP3_
 
 **References**:
 
