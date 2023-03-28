@@ -13,4 +13,4 @@ in particular: Anjo Seidel, Jonas Cremerius
 in particular: Britta Diem, Lasse Steffen
 
 ## Disclaimer
-Some parts of this wikis content are directly copied from the [one of its underlying project](https://github.com/bptlab/fCM-design-support/wiki). 
+Some parts of this wikis content are directly copied from the [one of its underlying project](https://github.com/bptlab/fCM-design-support/wiki). Therefore we do not guarantee for the correctness of these parts.
