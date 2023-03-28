@@ -1,3 +1,5 @@
+We model a goal as sequence of objectives. The Dependency Model allows to order the objectives which are represented by the circles.
+
 # DEP1 - Use State Transition Diagrams to Model Dependency Models.
 
 **Description**: The designer should use state transition diagrams to model dependency models. Supported notation elements are: Objectives with labels and transitions without labels in one direction between them. A designated start state is also essential
