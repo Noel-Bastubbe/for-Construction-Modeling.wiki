@@ -11,18 +11,18 @@
 
 > [General](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/General)
 
-[Data Model](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Data-Model)
+> [Data Model](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Data-Model)
 
-[Dependency Model](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Dependency-Model) 
+> [Dependency Model](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Dependency-Model) 
 
-[Fragments](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Fragments)
+> [Fragments](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Fragments)
 
-[Objective Model](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Objective-Model)
+> [Objective Model](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Objective-Model)
 
-[Object Lifecycle (OLC)](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Object-Lifecycle-(OLC))
+> [Object Lifecycle (OLC)](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Object-Lifecycle-(OLC))
 
-[Termination Condition](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Termination-Condition)
+> [Termination Condition](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Termination-Condition)
 
-[Consistency](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Consistency)  
+> [Consistency](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Consistency)  
 
 [**Guideline Integration**](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Guideline-Integration)
