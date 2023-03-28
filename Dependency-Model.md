@@ -1,10 +1,10 @@
-# DEP0 - Use State Transition Diagrams to Model Dependency Models.
+# DEP1 - Use State Transition Diagrams to Model Dependency Models.
 
 **Description**: The designer should use state transition diagrams to model dependency models. Supported notation elements are: Objectives with labels and transitions without labels in one direction between them. A designated start state is also essential
 
 **References**:
 
-# DEP1 - Link every Objectives to at least one other Objective.
+# DEP2 - Link every Objectives to at least one other Objective.
 
 **Description**: For representing a Goal, the Designer should use a single linear sequence of Objectives. Therefore every Objective should be directly or indirectly connected to every other one. 
 
@@ -14,13 +14,13 @@ _Example_DEP1_
 
 **References**:
 
-# DEP2 - Include the Start State into the Dependency Graph.
+# DEP3 - Include the Start State into the Dependency Graph.
 
 **Description**: Every Goal has a so called Start State that is neither renamable nor deletable. It describes the initial situation and in order to fulfil Guideline DEP1, especially the Start State must also be included into the dependency graph.
 
 **References**:
 
-# DEP3 - Mind Cyclic Dependencies.
+# DEP4 - Mind Cyclic Dependencies.
 
 **Description**: The Designer should make sure to only create linear sequences of Objectives to obtain clarity of their processing order.
 
@@ -30,7 +30,7 @@ _Example_DEP3_
 
 **References**:
 
-# DEP4 - Define Meaningful Objective Labels.
+# DEP5 - Define Meaningful Objective Labels.
 
 **Description**: The designer should use meaningful names for each Objective. Objective names should also be unique within one Goal.
 
