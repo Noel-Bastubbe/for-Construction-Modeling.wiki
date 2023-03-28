@@ -1,4 +1,4 @@
-We model a goal as sequence of objectives. The Dependency Model allows to order the objectives which are represented by the circles.
+We model a goal as a sequence of objectives. The Dependency Model allows to order the objectives which are represented by the circles.
 
 # DEP1 - Use State Transition Diagrams to Model Dependency Models.
 
