@@ -13,6 +13,7 @@ We model a goal as a sequence of objectives. The Dependency Model allows to orde
 **Example**: To give an impression about how a dependency model can look like, please have a look at the figure shown below.
 
 _Example_DEP1_
+![Example_DEP1](https://user-images.githubusercontent.com/68274879/228795983-a7ef6b7a-1866-46e4-a72b-799f8ee7bb30.png)
 
 **References**:
 
