@@ -2,7 +2,7 @@ We model a goal as a sequence of objectives. The Dependency Model allows to orde
 
 # DEP1 - Use State Transition Diagrams to Model Dependency Models.
 
-**Description**: The designer should use state transition diagrams to model dependency models. Supported notation elements are: Objectives with labels and transitions without labels in one direction between them. A designated start state is also essential
+**Description**: The designer should use state transition diagrams to model dependency models. Supported notation elements are: Objectives with labels and transitions without labels in one direction between them. The existence of both a designated start and final state is also essential.
 
 **References**:
 
@@ -12,8 +12,7 @@ We model a goal as a sequence of objectives. The Dependency Model allows to orde
 
 **Example**: To give an impression about how a dependency model can look like, please have a look at the figure shown below.
 
-_Example_DEP1_
-![Example_DEP1](https://user-images.githubusercontent.com/68274879/228795983-a7ef6b7a-1866-46e4-a72b-799f8ee7bb30.png)
+![Example_DEP1](https://user-images.githubusercontent.com/68274879/228796766-ccb1d0c9-a20a-4652-acb4-111e7eb82510.png)
 
 **References**:
 
