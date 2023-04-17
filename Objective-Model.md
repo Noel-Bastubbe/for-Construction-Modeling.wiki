@@ -6,4 +6,5 @@ In order to offer run-time decision support for construction processes, we need 
 
 ## OM2 (not implemented)- Objects don't change belongingness between objectives
 **Description:** In order to ensure consistency, the position (connections to other objects) of objects can´t be changed within two or more objectives. 
+
 **Example:** We assume that there are two Objectives: Objective1 and Objective2 (this is also their temporal order). Now there are the following objects: Floor1, Floor2 and Flat1. Now, in Objective1, Flat1 belongs (is linked) to Floor1 and Floor2 has no flat. Therefore, in Objective2, this scenario has to be the same as in Objective1 and Flat1 can´t change its belongingness and thus can´t belong to Floor2. 
