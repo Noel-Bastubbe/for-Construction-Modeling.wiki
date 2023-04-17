@@ -2,10 +2,12 @@ In order to offer run-time decision support for construction processes, we need 
 
 
 ## OM1 (not implemented) - Associations between Goal Model Objects correspond to Multiplicities of Data Model
-**Description:** The designer can only connect objects in the Objective Model that have associations in the Data Model. Furthermore, it should only be possible to link as many objects in the goal model as specified by the multiplicities of the data model.
+**Description:** The designer can only connect objects that have associations in the Data Model. Furthermore, it should only be possible to link as many objects in the goal model as specified by the multiplicities of the data model.
 
-**Example:** 
+**Example:** In this example, we have the following Data Model.
+![image](https://user-images.githubusercontent.com/82677197/232507809-4cc033a3-7a0a-47d9-9d3b-a17e6b2e2947.png)
 
+Now, in the Objective Model, there are some constraints. First of all, it should only be possible to connect two objects which have the classes Lift and House or House and Floor. Connecting two objects that have the classes Lift and Floor shouldn´t be possible since they aren´t connected in the Data Model. On top of that, you have to connect at least one but at most three floor objects to one house object because of the multiplicities in the Data Model.
 
 ## OM2 (not implemented)- Objects don't change belongingness between objectives
 **Description:** In order to ensure consistency, the position (connections to other objects) of objects can´t be changed within two or more objectives. 
