@@ -8,3 +8,9 @@ In order to offer run-time decision support for construction processes, we need 
 **Description:** In order to ensure consistency, the position (connections to other objects) of objects can´t be changed within two or more objectives. 
 
 **Example:** We assume that there are two Objectives: Objective1 and Objective2 (this is also their temporal order). Now there are the following objects: Floor1, Floor2 and Flat1. Now, in Objective1, Flat1 belongs (is linked) to Floor1 and Floor2 has no flat. Therefore, in Objective2, this scenario has to be the same as in Objective1 and Flat1 can´t change its belongingness and thus can´t belong to Floor2. 
+
+## OM3 - Objects should be mapped to classes in the Data Model
+**Description:** In order to ensure consistency, the Object Model and the Data Model have to be connected. More precisely, when defining a new class for an object in the dropdown of the Objective Model, this class has to appear in the Data Model. To ensure more convenience, it is also possible to select a class for an object in the Objective Model dropdown that already was defined in the Data Model.
+
+## OM4 - Object states should be mapped to corresponding OLC´s
+**Description:**
