@@ -1,4 +1,4 @@
-The Goal modeling is implemented via the [dependency modeler](Dependency-Model) and the [objective modeler](Objective-Model). 
-The dependency modeler is used to display the goal of the construction project. A goal is defined as a temporal order of objectives. The goal begins with a start state and ends with a final state. Goals can be used as to limit the possible state space during the analysis and as a way to represent milestones.
-The objective modeler is used to display each objective as an objective diagram. 
-Both the dependency modeler as well as the objective modeler are linked to the other diagram modelers via the mediator in order to realize cross-model guidelines and to ensure consistency between all modelers. 
+The Goal modeling is implemented via the [dependency model](Dependency-Model) and the [objective model](Objective-Model). 
+The dependency model displays the goal of the construction project. A goal is defined as a temporal order of objectives. The goal begins with a start state and ends with a final state. Goals can be used as to limit the possible state space during the analysis and as a way to represent milestones.
+The objective model displays each objective as an UML object diagram. 
+Both the dependency model as well as the objective model are linked to the other models via the mediator in order to realize cross-model guidelines and to ensure consistency between all models. 
