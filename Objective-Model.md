@@ -13,4 +13,4 @@ In order to offer run-time decision support for construction processes, we need 
 **Description:** In order to ensure consistency, the Object Model and the Data Model have to be connected. More precisely, when defining a new class for an object in the dropdown of the Objective Model, this class has to appear in the Data Model. To ensure more convenience, it is also possible to select a class for an object in the Objective Model dropdown that already was defined in the Data Model.
 
 ## OM4 - Object states should be mapped to corresponding OLC´s
-**Description:**
+**Description:** In order to ensure consistency, the Object Model and the OLC Model have to be connected. More precisely, when defining a new state for an object in the dropdown of the Objective Model, this state has to appear in the OLC Model of the selected object class. To ensure more convenience, it is also possible to select a state for an object in the Objective Model dropdown that already was defined in the OLC Model of the selected object class.
