@@ -18,7 +18,7 @@ We model a goal as a sequence of objectives. The Dependency Model allows to orde
 
 # DEP3 - Include the Start State into the Dependency Graph.
 
-**Description**: Every Goal has a so called Start State that is neither renamable nor deletable. It describes the initial situation and in order to fulfil Guideline DEP1, especially the Start State must also be included into the dependency graph.
+**Description**: Every Goal has a so called Start State that is neither renamable nor deletable. It describes the initial situation and in order to fulfill Guideline DEP1, especially the Start State must also be included into the dependency graph.
 
 **References**:
 
