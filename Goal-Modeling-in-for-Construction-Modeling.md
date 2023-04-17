@@ -1,1 +1,4 @@
-The goal modeling is implemented via the [object diagram modeler](https://github.com/timKraeuter/object-diagram-modeler/tree/master/modeler) by Tim Kräuter. You are supposed to model the goal state of each relevant object. The goal modeler is NOT YET linked to the other diagram modelers via the mediator in order to realise cross-model guidelines.
+The Goal modeling is implemented via the [dependency modeler]() and the [objective modeler](). 
+The dependency modeler is used to display the goal of the construction project. A goal is defined as a temporal order of objectives. Each goal begins with a start state and ends with a final state. Goals can be used as to limit the possible state space during the analysis and as a way to represent milestones.
+The objective modeler is used to display each objective as an objective diagram. 
+Both the dependency modeler as well as the objective modeler are linked to the other diagram modelers via the mediator in order to realize cross-model guidelines and to insure consistency between all modelers. 
