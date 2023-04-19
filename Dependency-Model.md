@@ -28,6 +28,6 @@ We model a goal as a sequence of objectives. The Dependency Model allows to orde
 
 <img width="777" alt="Screenshot 2023-04-19 at 13 30 30" src="https://user-images.githubusercontent.com/82448447/233061753-8b9247b5-5b1a-4c52-8038-88fdad95a75f.png">
 
-# DEP5 - Define Meaningful Objective Labels.
+# DEP6 - Define Meaningful Objective Labels.
 
 **Description**: The designer should use meaningful names for each Objective. Objective names should also be unique within one Goal.
