@@ -4,7 +4,7 @@
 
 > [General Characteristics of fCM](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/General-Characteristics-of-fCM)  
 [Example Use Case Construction Process](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Example-Use-Case-Construction-Process)
-[Goal Modeling in for-Construction-Modeling](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Goal-Modeling-in-for-Construction-Modeling)
+[Goal Modeling for-Construction-Modeling](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Goal-Modeling-in-for-Construction-Modeling)
 
 [**Architecture**](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Architecture)
 
