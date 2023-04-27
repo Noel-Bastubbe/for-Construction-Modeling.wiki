@@ -18,9 +18,7 @@
 > [Object Lifecycle (OLC)](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Object-Lifecycle-(OLC))  
 > [Termination Condition](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Termination-Condition)  
 > [Resource Model](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Resource-Model) 
-
 > [Role Model](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Role-Model) 
-
 > [Consistency](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Consistency)  
 
 [**Guideline Integration**](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Guideline-Integration)
