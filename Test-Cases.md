@@ -12,6 +12,7 @@ Since there are no automatic tests for our project, we have decided to set up a 
 | 06 | create the class "Class 0" using the drop down menu of the data object reference and select this class | Data object reference has the class "Class 0" |
 | 07 | create the state "State 0" using the drop down menu of the data object reference and select this state| Data object reference has the state "State 0" |
 | 08 | close the drop down menu by clicking outside of all objects| Drop down menu disappears |
+
 ## Data Model
 | Step | Action | Desired Result |
 | --- | --- | --- |
@@ -21,13 +22,14 @@ Since there are no automatic tests for our project, we have decided to set up a 
 | 12 | connect a new class with Class 1 using the "Link with new object" button from the context pad of Class 1| second connected class exists |
 | 13 | name the new class "Class 2" | new class is called "Class 2" |
 | 14 | create a new class using the "Create Class" Button from the panel | class exists |
-| 15 | name this class "Class 3" by clicking on the class | class is called "Class 3"|
+| 15 | name this class "Class 3" by clicking on the class | class is called "Class 3" |
 | 16 | connect Class 2 and Class 3 using the "Link object to other objects" button from the context pad of Class 2 | Class 2 and Class 3 are connected |
 | 17 | create a new class using the "Create Class" Button from the panel | class exists |
-| 18 | name this class "Class 4" by clicking on the class | class is called "Class 4"|
-| 19 | connect Class 3 and Class 4 using the "Associate Classes" button from the panel | Class 3 and Class 4 are connected|
-| 20 | delete Class 4 *| Class 4 ist gone (including all connections)|
-##Objective Model
+| 18 | name this class "Class 4" by clicking on the class | class is called "Class 4" |
+| 19 | connect Class 3 and Class 4 using the "Associate Classes" button from the panel | Class 3 and Class 4 are connected |
+| 20 | delete Class 4 *| Class 4 ist gone (including all connections) |
+
+## Objective Model
 | Step | Action | Desired Result |
 | --- | --- | --- |
 | 21 | change to Objective Model | in Objective Model | 
@@ -44,7 +46,7 @@ Since there are no automatic tests for our project, we have decided to set up a 
 | 32 | select for this object Class 1 | drop down has no instances for this class|
 | 33 | create "Instance 1" for this object and select it | new object is called "Instance 1" | 
 | 34 | delete Instance 3 | Instance 3 is gone | 
-| 35 | create a new objective called "Objective 2" using the drop down menu | Objective 2 exists ans is empty |
+| 35 | create a new objective called "Objective 2" using the drop down menu | Objective 2 exists and is empty |
 
  
 
