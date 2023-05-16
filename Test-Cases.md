@@ -48,6 +48,19 @@ Since there are no automatic tests for our project, we have decided to set up a 
 | 34 | delete Instance 3 | Instance 3 is gone | 
 | 35 | create a new objective called "Objective 2" using the drop down menu | Objective 2 exists and is empty |
 
+##Termination Condition 
+| Step | Action | Desired Result |
+| --- | --- | --- |
+| 36 | change to Termination Condition | in Termination Condition | 
+| 37 | add a new statement using the + button | statement for Class 1 exists | 
+| 38 | select State 1 | statement "Class 1 [State 1] exists 
+
+##Dependency Model 
+| Step | Action | Desired Result |
+| --- | --- | --- |
+| 39 | change to Dependency Model| in Dependency Model | 
+| 40 | connect Start State and Objective 2 | Start State and Objective 2 are connected | 
+
  
 
 
