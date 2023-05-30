@@ -10,7 +10,7 @@
 
 [**Guidelines**](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Guidelines)  
 
-> [General](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/General)  
+> [General](https://github.com/bptlab/fCM-design-support/wiki/General)  
 > [Dependency Model](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Dependency-Model)  
 > [Objective Model](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Objective-Model)  
 > [Resource Model](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Resource-Model)   
