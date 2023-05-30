@@ -1,8 +1,8 @@
 # Welcome to the for-Construction-Modeling wiki!
 
 ## Introduction
-This repository contains the prototype of the bachelor project BPT 2022/23.
-Our goal is to extend the modeling tool "fCM design support" to fit the use case of construction process modeling, to allow goal modeling, introduce runtime support and make recommendations based on the modelled goals in order to adapt the construction process to runtime errors.
+This repository contains the prototype of the bachelor project of the chair BPT 2022/23.
+Our goal is to extend the modeling tool "fCM design support" to fit the use case of construction process modeling. We want to allow goal modeling, introduce runtime support and make recommendations based on the modelled goals in order to adapt the construction process to runtime errors.
 
 ## The team
 ### BPMW 2022/ 23:
