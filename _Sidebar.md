@@ -10,6 +10,7 @@
 
 **Modeler**
 > [Objective Modeler](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Objective-Modeler)   
+> [Dependency Modeler](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Dependency-Modeler)   
 > [Resource Modeler](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Resource-Model)   
 > [Role Modeler](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Role-Model)   
 
