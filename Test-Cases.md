@@ -1,7 +1,9 @@
-# Test Cases 
-Since there are no automatic tests for our project, we have decided to set up a manuelle test list. These test cases can be used to check the functionality of the code before pushing on main. The order of test is as follows: isolated tests, import/ export tests and then interaction tests. 
+Since there are no automatic tests for our project, we have decided to set up a manual test list. These test cases can be used to check the functionality of the code before pushing onto the main branch. The order of test is as follows: isolated tests, import/ export tests and then interaction tests. 
+
 ## Explanation of Terms
-## Fragment Model
+
+### Fragment Model
+
 | Step | Action | Desired Result |
 | --- | --- | --- |
 | 01 | create a start event using the "Create StartEvent" Button from the panel | Start event exists |
@@ -13,7 +15,7 @@ Since there are no automatic tests for our project, we have decided to set up a 
 | 07 | create the state "State 0" using the drop down menu of the data object reference and select this state| Data object reference has the state "State 0" |
 | 08 | close the drop down menu by clicking outside of all objects| Drop down menu disappears |
 
-## Data Model
+### Data Model
 | Step | Action | Desired Result |
 | --- | --- | --- |
 | 09 | change to Data Model | in Data Model |
@@ -29,7 +31,7 @@ Since there are no automatic tests for our project, we have decided to set up a 
 | 19 | connect Class 3 and Class 4 using the "Associate Classes" button from the panel | Class 3 and Class 4 are connected |
 | 20 | delete Class 4 *| Class 4 ist gone (including all connections) |
 
-## Objective Model
+### Objective Model
 | Step | Action | Desired Result |
 | --- | --- | --- |
 | 21 | change to Objective Model | in Objective Model | 
@@ -48,14 +50,14 @@ Since there are no automatic tests for our project, we have decided to set up a 
 | 34 | delete Instance 3 | Instance 3 is gone | 
 | 35 | create a new objective called "Objective 2" using the drop down menu | Objective 2 exists and is empty |
 
-##Termination Condition 
+### Termination Condition 
 | Step | Action | Desired Result |
 | --- | --- | --- |
 | 36 | change to Termination Condition | in Termination Condition | 
 | 37 | add a new statement using the + button | statement for Class 1 exists | 
 | 38 | select State 1 | statement "Class 1 [State 1] exists 
 
-##Dependency Model 
+### Dependency Model 
 | Step | Action | Desired Result |
 | --- | --- | --- |
 | 39 | change to Dependency Model| in Dependency Model | 
