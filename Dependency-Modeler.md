@@ -1,1 +1,1 @@
--
+As defined by Seidel et al. we model a goal as a sequence of objectives. The Dependency Model allows ordering the objectives which are represented by the circles in the dependency graph.
