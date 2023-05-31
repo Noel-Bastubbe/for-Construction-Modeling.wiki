@@ -21,6 +21,6 @@
 > [Objective Model](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Objective-Model)  
 > [Consistency](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Consistency)    
 
-[**Guideline Integration**](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Guideline-Integration)
+[**Guideline Integration**](https://github.com/bptlab/fCM-design-support/wiki/Guideline-Integration)
 
 [**Test Cases**](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Test-Cases)
