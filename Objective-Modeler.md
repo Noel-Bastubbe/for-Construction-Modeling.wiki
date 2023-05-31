@@ -1,1 +1,1 @@
-.
+In order to model objectives we implemented the Objective Modeler, where it is possible to model many objectives which then can be ordered to one goal in the Dependency Modeler. As a way of representing objectives, we decided to use UML Object Diagrams since objectives consist of related objects. In the Objective Model, objects (which have to belong to one of the classes in the Data Model) can be given names and a state in order to be more precise.
