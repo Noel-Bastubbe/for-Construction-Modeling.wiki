@@ -1,5 +1,3 @@
-In order to model objectives we implemented the Objective Modeler, where it is possible to model many objectives which then can be ordered to one goal in the Dependency Modeler. As a way of representing objectives, we decided to use UML Object Diagrams since objectives consist of related objects. In the Objective Model, objects (which have to belong to one of the classes in the Data Model) can be given names and a state in order to be more precise.
-
 ## OM1 - Objects should be mapped to classes in the Data Model.
 
 **Description:** In order to ensure consistency, the objective model and the data model have to be connected. More precisely, when defining a new class for an object in the dropdown of the objective model, this class has to appear in the data model. To ensure more convenience, it is also possible to select a class for an object in the objective modeler dropdown that already was defined in the data model. 
