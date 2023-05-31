@@ -9,6 +9,7 @@
 [**Architecture**](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Architecture)
 
 **Modeler**
+> [Fragment Modeler](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Fragment-Modeler)   
 > [Objective Modeler](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Objective-Modeler)   
 > [Dependency Modeler](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Dependency-Modeler)   
 > [Resource Modeler](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Resource-Model)   
