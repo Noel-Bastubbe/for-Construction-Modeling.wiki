@@ -6,4 +6,10 @@ In the construction context, inheritance relationships exist, e.g., between a ge
 
 Every association has an inheritance property which is set to true or false depending on the type of association. In the case of an inheritance association, multiplicities are removed, meaning the sourceCardinality and targetCardinality properties are changed to an empty string.
 
+<od:class name="Door" id="Object_08qoa48" attributeValues="" type="od:Class"><od:associations>Association_1ltyv2o</od:associations></od:class>
+
+<od:class name="Glass Door" id="Object_1etjr7n" attributeValues="" type="od:Class" />
+
+<od:association id="Association_1ltyv2o" type="od:Association" sourceCardinality="" targetCardinality="" sourceRef="Object_08qoa48" targetRef="Object_1etjr7n" inheritance="true" />
+
  
