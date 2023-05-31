@@ -9,9 +9,9 @@
 [**Architecture**](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Architecture)
 
 **Modeler**
-> [Objective Modeler](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Objective-Modeler) 
-> [Resource Model](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Resource-Model)   
-> [Role Model](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Role-Model)   
+> [Objective Modeler](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Objective-Modeler)   
+> [Resource Modeler](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Resource-Model)   
+> [Role Modeler](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Role-Model)   
 
 [**Guidelines**](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Guidelines)  
 
