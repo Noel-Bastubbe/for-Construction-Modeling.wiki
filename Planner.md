@@ -3,6 +3,11 @@ The planner can be used through the button in the bottom right of the tool. It a
 * The resource-view groups the activites by executer and horizontally shows their execution time. Each activity also shows the NoP and all the dataobjects the activity is executed on. It is intended to be used by the workers. 
 * The all-actions-view provides an overview of all planned activities in order to also visualize instant activities (duration is zero). It depicts all the interesting properties of an scheduled activity in detail such as its dataobjects, assigned resources and execution time.
 
+For now there are some **constraints and assumptions** the designer needs to fulfill in order for our plan generation to work:
+* one-activity-fragments (fragments, gates and events are not taken into account yet)
+* no batch processing (no list-dataObjectReferences)
+* model must be without errors (objectives must be connected, objectStates reachable by activity sequence) and goal must be fulfillable
+
 
 ### workplace-view of the plan of the [example](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Example-Use-Case-Construction-Process)
 <img width="946" alt="wikiPlanWorkplaces" src="https://github.com/Noel-Bastubbe/for-Construction-Modeling/assets/82881590/1bb21f69-0cc9-4344-b85b-5230af1e1858">
