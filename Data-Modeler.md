@@ -12,6 +12,7 @@ Every association has an inheritance property which is set to true or false depe
 
 <od:association id="Association_1ltyv2o" type="od:Association" sourceCardinality="" targetCardinality="" sourceRef="Object_08qoa48" targetRef="Object_1etjr7n" inheritance="true" />
 
+### Data Model of Example
 <img width="524" alt="wikiDataclasses" src="https://github.com/Noel-Bastubbe/for-Construction-Modeling/assets/82881590/198c3668-409d-444e-88c9-9eb96105f1a6">
 
  
