@@ -1,3 +1,6 @@
+The planner can be used through the button in the bottom right of the tool. It automatically generates one of the shortest possible plans. The plan orders the defined activities and assignes resources and workplaces to fulfill the goal.
+
+
 ### workplace-view of the plan of the [example](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Example-Use-Case-Construction-Process)
 <img width="946" alt="wikiPlanWorkplaces" src="https://github.com/Noel-Bastubbe/for-Construction-Modeling/assets/82881590/1bb21f69-0cc9-4344-b85b-5230af1e1858">
 
