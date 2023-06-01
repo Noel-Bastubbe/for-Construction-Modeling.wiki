@@ -1,1 +1,1 @@
--
+### workplace-view of the plan of the example
