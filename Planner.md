@@ -7,6 +7,7 @@ For now there are some **constraints and assumptions** the designer needs to ful
 * one-activity-fragments (fragments, gates and events are not taken into account yet)
 * no batch processing (no list-dataObjectReferences)
 * model must be without errors (objectives must be connected, objectStates reachable by activity sequence) and goal must be fulfillable
+* object Instances must have integers as name (because we do not map generated objects to requested named objects yet)
 
 
 ### workplace-view of the plan of the [example](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Example-Use-Case-Construction-Process)
