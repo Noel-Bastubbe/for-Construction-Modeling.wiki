@@ -1,1 +1,1 @@
-Example
+The running example contains a construction site project that provides for the interior finishing of 2 houses. These are to be tiled or painted respectively. For this, painters, tilers and builders are needed. The companies involved are Picasso (painter), Michelangelo (tiler) and Bob (builder).
