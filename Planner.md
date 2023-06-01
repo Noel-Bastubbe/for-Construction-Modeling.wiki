@@ -1,7 +1,7 @@
-The planner can be used through the button in the bottom right of the tool. It automatically generates one of the shortest possible plans. The plan orders the defined activities and assignes resources and workplaces to fulfill the goal. Each plan can be viewed under three different aspects within the generated excel sheet. 
-* The workplace-view shows where which worker operates at which time. It is designed for the construction manager. 
-* The resource-view puts the focus on displaying where the companies have tasks and is intended to be used by the workers. 
-* The all-actions-view provides an overview of all planned activities in order to also visualize instant activities.
+The planner can be used through the button in the bottom right of the tool. It automatically generates one of the shortest possible plans regarding time. The plan orders the defined activities and assigns resources and workplaces to fulfill the goal. Each plan can be viewed under three different aspects within the generated excel sheet. 
+* The workplace-view groups the activities by location and horizontally shows their execution time. It is designed for the construction manager. 
+* The resource-view groups the activites by executer and horizontally shows their execution time. It is intended to be used by the workers. 
+* The all-actions-view provides an overview of all planned activities in order to also visualize instant activities (duration is zero).
 
 
 ### workplace-view of the plan of the [example](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Example-Use-Case-Construction-Process)
