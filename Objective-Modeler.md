@@ -1,6 +1,6 @@
 In order to model objectives we implemented the Objective Modeler, where it is possible to model many objectives which then can be ordered to one goal in the Dependency Modeler. As a way of representing objectives, we decided to use UML Object Diagrams since objectives consist of related objects. In the Objective Model, objects (which have to belong to one of the classes in the Data Model) can be given names and a state in order to be more precise.
 
-### Objectives of example
+### Objectives of the [example](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Example-Use-Case-Construction-Process)
 Start State
 
 <img width="293" alt="wikiStartState" src="https://github.com/Noel-Bastubbe/for-Construction-Modeling/assets/82881590/d286486b-776a-45b2-9682-418a91d9b956">
