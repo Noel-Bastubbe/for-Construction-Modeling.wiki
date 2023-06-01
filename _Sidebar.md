@@ -2,7 +2,7 @@
 
 **Background**
 
-> [General Characteristics of fCM (old wiki)](https://github.com/bptlab/fCM-design-support/wiki/General-Characteristics-of-fCM)  
+> [General Characteristics of fCM (> old wiki)](https://github.com/bptlab/fCM-design-support/wiki/General-Characteristics-of-fCM)  
 [Example Use Case Construction Process](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Example-Use-Case-Construction-Process)
 [Goal Modeling for-Construction-Modeling](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Goal-Modeling-in-for-Construction-Modeling)
 
@@ -20,11 +20,11 @@
 
 [**Guidelines**](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Guidelines)  
 
-> [General (old wiki)](https://github.com/bptlab/fCM-design-support/wiki/General)  
+> [General (> old wiki)](https://github.com/bptlab/fCM-design-support/wiki/General)  
 > [Fragment Model](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Fragment-Model)  
 > [Dependency Model](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Dependency-Model)  
 > [Objective Model](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Objective-Model)  
-> [Consistency (old wiki)](https://github.com/bptlab/fCM-design-support/wiki/Consistency)    
+> [Consistency (> old wiki)](https://github.com/bptlab/fCM-design-support/wiki/Consistency)    
 
 [**Guideline Integration** (old wiki)](https://github.com/bptlab/fCM-design-support/wiki/Guideline-Integration)
 
