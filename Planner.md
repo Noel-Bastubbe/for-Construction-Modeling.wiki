@@ -7,6 +7,7 @@ For now there are some **constraints and assumptions** the designer needs to ful
 * one-activity-fragments (fragments, gates and events are not taken into account yet)
 * activities only have one outputSet
 * no batch processing (no list-dataObjectReferences)
+* olc and data model associations (and multiplicities) are not taken into account yet -> activity can write objects of inputset that are nor associated (e.g. a room and a house that do not belong to each other)
 * model must be without errors (objectives must be connected, objectStates reachable by activity sequence) and goal must be fulfillable (given the start state)
 * object Instances must have integers as name (because we do not map generated objects to requested named objects yet)
 
