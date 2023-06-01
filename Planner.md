@@ -1,4 +1,4 @@
-The planner can be used through the button in the bottom right of the tool. It automatically generates one of the shortest possible plans. The plan orders the defined activities and assignes resources and workplaces to fulfill the goal.
+The planner can be used through the button in the bottom right of the tool. It automatically generates one of the shortest possible plans. The plan orders the defined activities and assignes resources and workplaces to fulfill the goal. Each plan can be viewed under the three different aspects within the generated excel sheet.
 
 
 ### workplace-view of the plan of the [example](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Example-Use-Case-Construction-Process)
