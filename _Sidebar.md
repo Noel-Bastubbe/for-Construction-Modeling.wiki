@@ -24,7 +24,7 @@
 > [Fragment Model](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Fragment-Model)  
 > [Dependency Model](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Dependency-Model)  
 > [Objective Model](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Objective-Model)  
-> [Consistency](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Consistency)    
+> [Consistency](https://github.com/bptlab/fCM-design-support/wiki/Consistency)    
 
 [**Guideline Integration**](https://github.com/bptlab/fCM-design-support/wiki/Guideline-Integration)
 
