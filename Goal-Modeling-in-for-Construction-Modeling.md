@@ -6,9 +6,12 @@ Both the dependency model as well as the objective model are linked to the other
 ### Goal model of the [example](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Example-Use-Case-Construction-Process)
 <img width="484" alt="wikiDependencies" src="https://github.com/Noel-Bastubbe/for-Construction-Modeling/assets/82881590/74f5374b-73b0-4b29-b966-9a06b87b6c08">
 
-Start State                     Objective 1
+Start State
 
 <img width="293" alt="wikiStartState" src="https://github.com/Noel-Bastubbe/for-Construction-Modeling/assets/82881590/acf5557c-75a4-429e-b305-4b32187c498d">
+
+Objective 1
+
 <img width="281" alt="wikiObjective1" src="https://github.com/Noel-Bastubbe/for-Construction-Modeling/assets/82881590/aee11ba6-643f-431e-bf9b-a1ad3b19997c">
 
 Objective 2
