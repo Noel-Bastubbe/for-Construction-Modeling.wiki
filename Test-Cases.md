@@ -37,7 +37,7 @@ Since there are no automatic tests for our project, we have decided to set up a 
 | 21 | change to Objective Model | in Objective Model | 
 | 22 | create an objective using the "Create Objective" button from the panel | object exists |
 | 23 | create a class called "Class 4" using the dropdown menu and select it | object is off Class 4 | 
-| 24 | create an instance called "Instance 1" using the dropdown menu and select it | object Instance 1 | 
+| 24 | create an instance called "Instance 1" using the dropdown menu and select it | object is Instance 1 | 
 | 25 | create a state called "State 1" using the dropdown menu and select it | object is in State 1 | 
 | 26 | create a new object using the "Link with new object" button from the context pad of Instance 1| second object exists |
 | 27 | select for this object also Class 4 and name it "Instance 2" | new object is called "Instance 2"| 
@@ -56,15 +56,44 @@ Since there are no automatic tests for our project, we have decided to set up a 
 | 36 | change to Termination Condition | in Termination Condition | 
 | 37 | add a new statement using the + button | statement for Class 1 exists | 
 | 38 | select State 1 | statement "Class 1 [State 1] exists 
+| ? | ? | ? |
 
 ### Dependency Model 
 | Step | Action | Desired Result |
 | --- | --- | --- |
 | 39 | change to Dependency Model| in Dependency Model | 
 | 40 | connect Start State and Objective 2 | Start State and Objective 2 are connected | 
+| 41 | create a new objective using the "Append Objective" button from the context pad of Objective 2 | new objective exists | 
+| 42 | name this objective "Objective 3" by double clicking on the objective | objective is called Objective 3 | 
+| 43 | create a new objective using the "Create Objective" button from the panel | another objective exists | 
+| 44 | name this objective "Objective 4" by double clicking on the objective | objective is called Objective 4 | 
+| 45 | connect Objective 3 and Objective 4 using the "Create Objective" button from the context pad of Objective 3 | Objective 3 and Objective 4 are connected | 
+| 46 | delete Objective 3 using ? | Objective 3 is gone, all connected edges are gone, Warning is shown | 
 
- 
+### OLC Model
+| Step | Action | Desired Result |
+| --- | --- | --- |
+| 47 | change to OLC Model |in OLC |
+| 48 | create a class called "Class 5" using the dropdown menu and select it | Class 5 exists | 
+| 49 | create a new state using the "Create State" button from the panel | state exists | 
+| 50 | name this state "State 1" by double clicking on the state | state is called State 1 | 
+| 51 | create a new state using the "Append State" button from the context pad of State 1 | new state exists and is connect to State 1| 
+| 52 | name this state "State 2" by double clicking on the state | state is called State 2 | 
+| 53 | create a new state using the "Create State" button from the panel | state exists | 
+| 54 | name this state "State 3" by double clicking on the state | state is called State 3 | 
+| 55 | connect State 2 and State 3 using the "Connect" button from the context pad of State 2 | State 2 and State 3 are connected | 
+| 56 | create a new state using the "Create State" button from the panel | state exists | 
+| 57 | name this state "State 4" by double clicking on the state | state is called State 4 | 
+| 58 | connect State 3 and State 4 using the "Connect" button from the context pad of State 3 | State 3 and State 4 are connected | 
+| 59 | delete State 4 using ? | State 4 is gone, all connected edges are gone | 
+| ? | change to different class | ? |
 
+### Import/ Export 
+| Step | Action | Desired Result |
+| --- | --- | --- |
+| ? | export the project using the "Save" button the top bar | project is exported without any errors | 
+| ? | hard refresh and import the same project using the "Open" button the top bar | project is displayed exactly as is was before the export | 
 
+##Interaction between Models
 
 
