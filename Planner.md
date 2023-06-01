@@ -5,6 +5,7 @@ The planner can be used through the button in the bottom right of the tool. It a
 
 For now there are some **constraints and assumptions** the designer needs to fulfill in order for our plan generation to work:
 * one-activity-fragments (fragments, gates and events are not taken into account yet)
+* activities only have one inputSet
 * no batch processing (no list-dataObjectReferences)
 * model must be without errors (objectives must be connected, objectStates reachable by activity sequence) and goal must be fulfillable
 * object Instances must have integers as name (because we do not map generated objects to requested named objects yet)
