@@ -2,7 +2,7 @@
 
 ## Introduction
 This repository contains the prototype of the bachelor project 2022/23 of the Business Process Technology chair at the Hasso-Plattner-Institute.
-Our goal is to extend the modeling tool "fCM design support" to fit the use case of construction process modeling. We want to allow goal modeling, introduce runtime support and make recommendations based on the modelled goals in order to adapt the construction process to runtime errors.
+Our goal is to extend the modeling tool ["fcm design support"](https://github.com/bptlab/fCM-design-support) to fit the use case of construction process modeling. We want to allow goal modeling, introduce runtime support and make recommendations based on the modelled goals in order to adapt the construction process to runtime errors and changes such as material and staff shortages and new requirements.
 
 ## The team
 ### BPMW 2022/ 23:
@@ -13,4 +13,4 @@ in particular: Anjo Seidel, Jonas Cremerius
 in particular: Britta Diem, Lasse Steffen
 
 ## Disclaimer
-Some parts of this wikis content are directly copied from the [one of its underlying project](https://github.com/bptlab/fCM-design-support/wiki). Therefore we do not guarantee for the correctness of these parts.
+Some parts of this wiki's content are directly copied from the [one of its underlying project](https://github.com/bptlab/fCM-design-support/wiki). Therefore we do not guarantee for the correctness of these parts.
