@@ -16,6 +16,8 @@
 > [Resource Modeler](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Resource-Model)   
 > [Role Modeler](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Role-Model)   
 
+[**Planner**](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Planner)
+
 [**Guidelines**](https://github.com/Noel-Bastubbe/for-Construction-Modeling/wiki/Guidelines)  
 
 > [General](https://github.com/bptlab/fCM-design-support/wiki/General)  
