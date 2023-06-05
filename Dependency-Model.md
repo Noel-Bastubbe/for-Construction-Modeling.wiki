@@ -2,7 +2,7 @@
 
 **Description**: The designer should use state transition diagrams to model dependency models. Supported notation elements are: Objectives with labels and transitions without labels in one direction between them. The existence of a designated start state is also essential.
 
-# DEP2 - Link every Objectives to at least one other Objective.
+# DEP2 - Link every Objective to at least one other Objective.
 
 **Description**: For representing a goal, the designer should use a connected and directed graph of objectives. Therefore every objective should be directly or indirectly connected to every other one. 
 
